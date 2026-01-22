@@ -4,3 +4,6 @@
 [submodule "submodules/skyreels"]
 	path = submodules/skyreels
 	url = https://github.com/SkyworkAI/SkyReels-V2
+[submodule "submodules/flash-attention"]
+	path = submodules/flash-attention
+	url = https://github.com/Dao-AILab/flash-attention
